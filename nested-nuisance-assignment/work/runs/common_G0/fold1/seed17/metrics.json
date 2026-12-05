@@ -1,0 +1,92 @@
+{
+  "IDRiD_02": {
+    "aupr": 0.900275798124693,
+    "cldice": 0.8304339384166347,
+    "dice": 0.8290255763688889,
+    "sensitivity": 0.7826807805127205,
+    "specificity": 0.989201731551508,
+    "test_transform": "G0",
+    "threshold": 0.5,
+    "vessel_fraction": 0.09283879998526556
+  },
+  "IDRiD_16": {
+    "aupr": 0.9346765382518266,
+    "cldice": 0.8768240614588593,
+    "dice": 0.8599791499279635,
+    "sensitivity": 0.8175230400202225,
+    "specificity": 0.9902299993371778,
+    "test_transform": "G0",
+    "threshold": 0.5,
+    "vessel_fraction": 0.10448145094806266
+  },
+  "IDRiD_28": {
+    "aupr": 0.9600844337527688,
+    "cldice": 0.8984535972167802,
+    "dice": 0.8942143029742762,
+    "sensitivity": 0.8819555260812921,
+    "specificity": 0.9867809116727303,
+    "test_transform": "G0",
+    "threshold": 0.5,
+    "vessel_fraction": 0.12729563066776586
+  },
+  "IDRiD_32": {
+    "aupr": 0.959678607798078,
+    "cldice": 0.9172424271277029,
+    "dice": 0.8925844476192063,
+    "sensitivity": 0.8647886447760096,
+    "specificity": 0.9893971574011129,
+    "test_transform": "G0",
+    "threshold": 0.5,
+    "vessel_fraction": 0.12693062896127688
+  },
+  "IDRiD_33": {
+    "aupr": 0.9056939254496883,
+    "cldice": 0.8405042088143956,
+    "dice": 0.8345385736752647,
+    "sensitivity": 0.7897519537886796,
+    "specificity": 0.9889666186299783,
+    "test_transform": "G0",
+    "threshold": 0.5,
+    "vessel_fraction": 0.09682755680023583
+  },
+  "IDRiD_40": {
+    "aupr": 0.9700751527247666,
+    "cldice": 0.9206067340575392,
+    "dice": 0.9123995168074404,
+    "sensitivity": 0.9165659479901832,
+    "specificity": 0.9855506192374405,
+    "test_transform": "G0",
+    "threshold": 0.5,
+    "vessel_fraction": 0.13502031963951064
+  },
+  "IDRiD_42": {
+    "aupr": 0.9664885851398839,
+    "cldice": 0.9182267467289011,
+    "dice": 0.9018868130846796,
+    "sensitivity": 0.8730417478194732,
+    "specificity": 0.9910562923063977,
+    "test_transform": "G0",
+    "threshold": 0.5,
+    "vessel_fraction": 0.12432882019751111
+  },
+  "IDRiD_48": {
+    "aupr": 0.8705196627822104,
+    "cldice": 0.7927278570007805,
+    "dice": 0.7972886762360608,
+    "sensitivity": 0.7447410762171883,
+    "specificity": 0.9880426861385497,
+    "test_transform": "G0",
+    "threshold": 0.5,
+    "vessel_fraction": 0.08831071098252968
+  },
+  "IDRiD_50": {
+    "aupr": 0.9274258322030816,
+    "cldice": 0.8747425853091239,
+    "dice": 0.8478703484141191,
+    "sensitivity": 0.8714638696989778,
+    "specificity": 0.9843481962146005,
+    "test_transform": "G0",
+    "threshold": 0.5,
+    "vessel_fraction": 0.07832107255885962
+  }
+}

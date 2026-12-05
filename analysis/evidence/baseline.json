@@ -1,0 +1,1387 @@
+{
+  "evidence_files_verified": 39,
+  "bootstrap_resamples": 10000,
+  "seed": 20261112,
+  "tolerance": {
+    "mean": 0.0001,
+    "ci": 0.0002
+  },
+  "contrasts": [
+    {
+      "study": "NNA-GATE1-01",
+      "key": "pooled.crossing_benefit.dice",
+      "role": "registered",
+      "quantity": "Crossed minus nested assignment (primary endpoint), dice, pooled over three assignment seeds",
+      "recorded": {
+        "n": 54,
+        "mean_delta": 0.0006912426384128699,
+        "ci95": [
+          4.029626951512126e-05,
+          0.001395335891563284
+        ],
+        "p_signflip": 0.0547945205479452,
+        "wins": 33,
+        "losses": 21
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": 0.0006870370370370367,
+        "ci95": [
+          2.5895061728396996e-05,
+          0.0014025617283950648
+        ],
+        "p_signflip": 0.05069493050694931,
+        "wins": 33,
+        "losses": 21,
+        "ties": 0
+      },
+      "check": {
+        "abs_diff_mean": 4.20560137583321e-06,
+        "max_abs_diff_ci": 1.4401207786724265e-05,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "NNA-GATE1-01",
+      "key": "pooled.heterogeneity_cost.dice",
+      "role": "registered",
+      "quantity": "Nested mixture minus the matched single regime, dice, pooled over three assignment seeds",
+      "recorded": {
+        "n": 54,
+        "mean_delta": -0.006685977499153699,
+        "ci95": [
+          -0.007979446538147635,
+          -0.005503038999401196
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 2,
+        "losses": 52
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": -0.0066839506172839515,
+        "ci95": [
+          -0.007926080246913585,
+          -0.0054932098765432084
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 2,
+        "losses": 52,
+        "ties": 0
+      },
+      "check": {
+        "abs_diff_mean": 2.0268818697478236e-06,
+        "max_abs_diff_ci": 5.33662912340499e-05,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "NNA-GATE1-01",
+      "key": "pooled.crossed-matched_common.dice",
+      "role": "registered",
+      "quantity": "Crossed mixture minus the matched single regime, dice, pooled over three assignment seeds",
+      "recorded": {
+        "n": 54,
+        "mean_delta": -0.0059947348607408265,
+        "ci95": [
+          -0.007066876250980392,
+          -0.004998636816243313
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 2,
+        "losses": 52
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": -0.005996913580246915,
+        "ci95": [
+          -0.007016682098765437,
+          -0.00495986111111112
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 2,
+        "losses": 52,
+        "ties": 0
+      },
+      "check": {
+        "abs_diff_mean": 2.178719506088639e-06,
+        "max_abs_diff_ci": 5.019415221495585e-05,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "NNA-GATE1-01",
+      "key": "pooled.crossing_benefit.aupr",
+      "role": "registered",
+      "quantity": "Crossed minus nested assignment (primary endpoint), aupr, pooled over three assignment seeds",
+      "recorded": {
+        "n": 54,
+        "mean_delta": 0.0008663736244615096,
+        "ci95": [
+          0.00011767789730572822,
+          0.0017424550330389565
+        ],
+        "p_signflip": 0.0365963403659634,
+        "wins": 35,
+        "losses": 19
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": 0.0008666666666666672,
+        "ci95": [
+          0.00011481481481481851,
+          0.0017741975308641963
+        ],
+        "p_signflip": 0.0347965203479652,
+        "wins": 35,
+        "losses": 19,
+        "ties": 0
+      },
+      "check": {
+        "abs_diff_mean": 2.930422051576143e-07,
+        "max_abs_diff_ci": 3.174249782523977e-05,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "NNA-GATE1-01",
+      "key": "pooled.heterogeneity_cost.aupr",
+      "role": "registered",
+      "quantity": "Nested mixture minus the matched single regime, aupr, pooled over three assignment seeds",
+      "recorded": {
+        "n": 54,
+        "mean_delta": -0.006321115690540946,
+        "ci95": [
+          -0.007924825712949208,
+          -0.004994954657229851
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 1,
+        "losses": 53
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": -0.006319135802469135,
+        "ci95": [
+          -0.00791729938271605,
+          -0.005004907407407411
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 1,
+        "losses": 53,
+        "ties": 0
+      },
+      "check": {
+        "abs_diff_mean": 1.9798880718114448e-06,
+        "max_abs_diff_ci": 9.9527501775604e-06,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "NNA-GATE1-01",
+      "key": "pooled.crossed-matched_common.aupr",
+      "role": "registered",
+      "quantity": "Crossed mixture minus the matched single regime, aupr, pooled over three assignment seeds",
+      "recorded": {
+        "n": 54,
+        "mean_delta": -0.005454742066079437,
+        "ci95": [
+          -0.006680694952034232,
+          -0.004413191138253678
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 2,
+        "losses": 52
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": -0.005452469135802468,
+        "ci95": [
+          -0.006636435185185187,
+          -0.004401234567901235
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 2,
+        "losses": 52,
+        "ties": 0
+      },
+      "check": {
+        "abs_diff_mean": 2.2729302769693843e-06,
+        "max_abs_diff_ci": 4.425976684904482e-05,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "NNA-GATE1-01",
+      "key": "pooled.crossing_benefit.cldice",
+      "role": "registered",
+      "quantity": "Crossed minus nested assignment (primary endpoint), cldice, pooled over three assignment seeds",
+      "recorded": {
+        "n": 54,
+        "mean_delta": 0.0009886376903737515,
+        "ci95": [
+          6.404520313420524e-05,
+          0.0019430970194450519
+        ],
+        "p_signflip": 0.04659534046595341,
+        "wins": 33,
+        "losses": 21
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": 0.0009876543209876572,
+        "ci95": [
+          3.827160493827613e-05,
+          0.0019407407407407448
+        ],
+        "p_signflip": 0.0481951804819518,
+        "wins": 33,
+        "losses": 21,
+        "ties": 0
+      },
+      "check": {
+        "abs_diff_mean": 9.833693860943852e-07,
+        "max_abs_diff_ci": 2.5773598195929117e-05,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "NNA-GATE1-01",
+      "key": "pooled.heterogeneity_cost.cldice",
+      "role": "registered",
+      "quantity": "Nested mixture minus the matched single regime, cldice, pooled over three assignment seeds",
+      "recorded": {
+        "n": 54,
+        "mean_delta": -0.008843279199145309,
+        "ci95": [
+          -0.010933840348653814,
+          -0.007043124624017451
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 3,
+        "losses": 51
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": -0.008837037037037036,
+        "ci95": [
+          -0.010914212962962966,
+          -0.0070289969135802505
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 3,
+        "losses": 51,
+        "ties": 0
+      },
+      "check": {
+        "abs_diff_mean": 6.242162108273039e-06,
+        "max_abs_diff_ci": 1.9627385690848542e-05,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "NNA-GATE1-01",
+      "key": "pooled.crossed-matched_common.cldice",
+      "role": "registered",
+      "quantity": "Crossed mixture minus the matched single regime, cldice, pooled over three assignment seeds",
+      "recorded": {
+        "n": 54,
+        "mean_delta": -0.007854641508771559,
+        "ci95": [
+          -0.009551375762760465,
+          -0.006348120761327823
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 2,
+        "losses": 52
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": -0.007849382716049378,
+        "ci95": [
+          -0.009518626543209875,
+          -0.006258533950617286
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 2,
+        "losses": 51,
+        "ties": 1
+      },
+      "check": {
+        "abs_diff_mean": 5.258792722180605e-06,
+        "max_abs_diff_ci": 8.95868107105369e-05,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "NNA-GATE1-01",
+      "key": "contrasts.crossed_s1-fixed_s1.dice",
+      "role": "registered",
+      "quantity": "Crossed minus nested, Dice, assignment seed 1",
+      "recorded": {
+        "n": 54,
+        "mean_delta": 0.0005662318977849014,
+        "ci95": [
+          -0.00020258659616897493,
+          0.001319669909771359
+        ],
+        "p_signflip": 0.1668833116688331,
+        "wins": 31,
+        "losses": 23
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": 0.0005629629629629688,
+        "ci95": [
+          -0.00020370370370369572,
+          0.001320370370370375
+        ],
+        "p_signflip": 0.16768323167683233,
+        "wins": 31,
+        "losses": 22,
+        "ties": 1
+      },
+      "check": {
+        "abs_diff_mean": 3.2689348219326012e-06,
+        "max_abs_diff_ci": 1.117107534720789e-06,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "NNA-GATE1-01",
+      "key": "contrasts.crossed_s2-fixed_s2.dice",
+      "role": "registered",
+      "quantity": "Crossed minus nested, Dice, assignment seed 2",
+      "recorded": {
+        "n": 54,
+        "mean_delta": 0.00022653153343895452,
+        "ci95": [
+          -0.00105878038511304,
+          0.0016949813950219157
+        ],
+        "p_signflip": 0.7737226277372263,
+        "wins": 27,
+        "losses": 27
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": 0.0002185185185185109,
+        "ci95": [
+          -0.0010778240740740765,
+          0.0017556018518518587
+        ],
+        "p_signflip": 0.7824217578242175,
+        "wins": 25,
+        "losses": 27,
+        "ties": 2
+      },
+      "check": {
+        "abs_diff_mean": 8.013014920443617e-06,
+        "max_abs_diff_ci": 6.062045682994296e-05,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "NNA-GATE1-01",
+      "key": "contrasts.crossed_s3-fixed_s3.dice",
+      "role": "registered",
+      "quantity": "Crossed minus nested, Dice, assignment seed 3",
+      "recorded": {
+        "n": 54,
+        "mean_delta": 0.001280964484014754,
+        "ci95": [
+          0.00023406914172043207,
+          0.002466552115191535
+        ],
+        "p_signflip": 0.0216978302169783,
+        "wins": 35,
+        "losses": 19
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": 0.0012796296296296306,
+        "ci95": [
+          0.00024624999999999354,
+          0.0024499999999999973
+        ],
+        "p_signflip": 0.024197580241975804,
+        "wins": 34,
+        "losses": 18,
+        "ties": 2
+      },
+      "check": {
+        "abs_diff_mean": 1.3348543851233845e-06,
+        "max_abs_diff_ci": 1.6552115191537705e-05,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "NNA-GATE1-01",
+      "key": "contrasts.transformation_cost(mean_common-raw).dice",
+      "role": "registered",
+      "quantity": "Mean single-regime model minus the untransformed model, Dice",
+      "recorded": {
+        "n": 54,
+        "mean_delta": -0.0016599709467682122,
+        "ci95": [
+          -0.002112365115396817,
+          -0.0012460100681575795
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 5,
+        "losses": 49
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": -0.0016617283950617345,
+        "ci95": [
+          -0.002098163580246917,
+          -0.001242592592592618
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 5,
+        "losses": 49,
+        "ties": 0
+      },
+      "check": {
+        "abs_diff_mean": 1.7574482935223297e-06,
+        "max_abs_diff_ci": 1.4201535149899799e-05,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "VSP-PILOT-01",
+      "key": "contrasts.vlm-shuffled.dice",
+      "role": "registered",
+      "quantity": "Selected minus shuffled recipes (primary endpoint), dice",
+      "recorded": {
+        "n": 54,
+        "mean_delta": -0.0006680357998134634,
+        "ci95": [
+          -0.0018457907329912002,
+          0.0004795328101044259
+        ],
+        "p_signflip": 0.2655734426557344,
+        "wins": 23,
+        "losses": 31
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": -0.000653703703703714,
+        "ci95": [
+          -0.001835185185185201,
+          0.0005018981481481372
+        ],
+        "p_signflip": 0.28517148285171484,
+        "wins": 23,
+        "losses": 31,
+        "ties": 0
+      },
+      "check": {
+        "abs_diff_mean": 1.4332096109749429e-05,
+        "max_abs_diff_ci": 2.236533804371129e-05,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "VSP-PILOT-01",
+      "key": "contrasts.vlm-shuffled.aupr",
+      "role": "registered",
+      "quantity": "Selected minus shuffled recipes (primary endpoint), aupr",
+      "recorded": {
+        "n": 54,
+        "mean_delta": -0.00030748280612978525,
+        "ci95": [
+          -0.0013627779152534342,
+          0.0006696030132120916
+        ],
+        "p_signflip": 0.5655434456554345,
+        "wins": 28,
+        "losses": 26
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": -0.00030925925925925603,
+        "ci95": [
+          -0.001394444444444441,
+          0.00069444444444444
+        ],
+        "p_signflip": 0.5627437256274372,
+        "wins": 28,
+        "losses": 25,
+        "ties": 1
+      },
+      "check": {
+        "abs_diff_mean": 1.7764531294707855e-06,
+        "max_abs_diff_ci": 3.166652919100684e-05,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "VSP-PILOT-01",
+      "key": "contrasts.vlm-shuffled.cldice",
+      "role": "registered",
+      "quantity": "Selected minus shuffled recipes (primary endpoint), cldice",
+      "recorded": {
+        "n": 54,
+        "mean_delta": -0.0019227050781702069,
+        "ci95": [
+          -0.003836815699403065,
+          -2.3587040660147574e-05
+        ],
+        "p_signflip": 0.056394360563943605,
+        "wins": 19,
+        "losses": 35
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": -0.0019259259259259255,
+        "ci95": [
+          -0.003866759259259269,
+          -5.7361111111097504e-05
+        ],
+        "p_signflip": 0.059494050594940506,
+        "wins": 19,
+        "losses": 35,
+        "ties": 0
+      },
+      "check": {
+        "abs_diff_mean": 3.2208477557186654e-06,
+        "max_abs_diff_ci": 3.377407045094993e-05,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "VSP-PILOT-01",
+      "key": "contrasts.fixed-raw.dice",
+      "role": "registered",
+      "quantity": "Fixed CLAHE minus untransformed, dice",
+      "recorded": {
+        "n": 54,
+        "mean_delta": -0.001850136402055161,
+        "ci95": [
+          -0.0027281513028447227,
+          -0.0009865621840296475
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 12,
+        "losses": 42
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": -0.001864814814814815,
+        "ci95": [
+          -0.0027130092592592666,
+          -0.001011064814814813
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 12,
+        "losses": 42,
+        "ties": 0
+      },
+      "check": {
+        "abs_diff_mean": 1.4678412759654104e-05,
+        "max_abs_diff_ci": 2.450263078516545e-05,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "VSP-PILOT-01",
+      "key": "contrasts.fixed-raw.aupr",
+      "role": "registered",
+      "quantity": "Fixed CLAHE minus untransformed, aupr",
+      "recorded": {
+        "n": 54,
+        "mean_delta": -0.002049531555550377,
+        "ci95": [
+          -0.0028221465582298198,
+          -0.0013122006208633752
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 10,
+        "losses": 44
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": -0.002046296296296295,
+        "ci95": [
+          -0.0028166666666666626,
+          -0.0013314351851851875
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 10,
+        "losses": 43,
+        "ties": 1
+      },
+      "check": {
+        "abs_diff_mean": 3.235259254081614e-06,
+        "max_abs_diff_ci": 1.9234564321812288e-05,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "VSP-PILOT-01",
+      "key": "contrasts.fixed-raw.cldice",
+      "role": "registered",
+      "quantity": "Fixed CLAHE minus untransformed, cldice",
+      "recorded": {
+        "n": 54,
+        "mean_delta": -0.003147188207166208,
+        "ci95": [
+          -0.004771728498650512,
+          -0.0015574478195224542
+        ],
+        "p_signflip": 0.00019998000199980003,
+        "wins": 13,
+        "losses": 41
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": -0.0031500000000000005,
+        "ci95": [
+          -0.004713009259259266,
+          -0.0015537037037037012
+        ],
+        "p_signflip": 0.0005999400059994001,
+        "wins": 13,
+        "losses": 41,
+        "ties": 0
+      },
+      "check": {
+        "abs_diff_mean": 2.8117928337922406e-06,
+        "max_abs_diff_ci": 5.871923939124602e-05,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "VSP-PILOT-01",
+      "key": "contrasts.shuffled-raw.dice",
+      "role": "registered",
+      "quantity": "Shuffled recipes minus untransformed, dice",
+      "recorded": {
+        "n": 54,
+        "mean_delta": -0.0046691736126931,
+        "ci95": [
+          -0.005920871944460244,
+          -0.0035291991055533996
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 7,
+        "losses": 47
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": -0.004679629629629624,
+        "ci95": [
+          -0.0059518981481481385,
+          -0.0034962962962962895
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 7,
+        "losses": 47,
+        "ties": 0
+      },
+      "check": {
+        "abs_diff_mean": 1.0456016936524065e-05,
+        "max_abs_diff_ci": 3.2902809257110126e-05,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "VSP-PILOT-01",
+      "key": "contrasts.shuffled-raw.aupr",
+      "role": "registered",
+      "quantity": "Shuffled recipes minus untransformed, aupr",
+      "recorded": {
+        "n": 54,
+        "mean_delta": -0.004431846219145348,
+        "ci95": [
+          -0.005531333127115841,
+          -0.003447647807018094
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 2,
+        "losses": 52
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": -0.004424074074074074,
+        "ci95": [
+          -0.005546296296296298,
+          -0.0034388888888888945
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 2,
+        "losses": 52,
+        "ties": 0
+      },
+      "check": {
+        "abs_diff_mean": 7.772145071274078e-06,
+        "max_abs_diff_ci": 1.496316918045762e-05,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "VSP-PILOT-01",
+      "key": "contrasts.shuffled-raw.cldice",
+      "role": "registered",
+      "quantity": "Shuffled recipes minus untransformed, cldice",
+      "recorded": {
+        "n": 54,
+        "mean_delta": -0.005602626890760591,
+        "ci95": [
+          -0.007531544357755312,
+          -0.0037298218219109346
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 10,
+        "losses": 44
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": -0.0056018518518518474,
+        "ci95": [
+          -0.007585231481481473,
+          -0.0036851388888888884
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 10,
+        "losses": 44,
+        "ties": 0
+      },
+      "check": {
+        "abs_diff_mean": 7.750389087431489e-07,
+        "max_abs_diff_ci": 5.368712372616144e-05,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "VSP-PILOT-01",
+      "key": "contrasts.vlm-raw.dice",
+      "role": "registered",
+      "quantity": "Selected recipes minus untransformed, dice",
+      "recorded": {
+        "n": 54,
+        "mean_delta": -0.005337209412506563,
+        "ci95": [
+          -0.006506505774306352,
+          -0.004217723607941469
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 6,
+        "losses": 48
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": -0.005333333333333338,
+        "ci95": [
+          -0.006520416666666674,
+          -0.004190740740740746
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 6,
+        "losses": 48,
+        "ties": 0
+      },
+      "check": {
+        "abs_diff_mean": 3.87607917322428e-06,
+        "max_abs_diff_ci": 2.6982867200723605e-05,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "VSP-PILOT-01",
+      "key": "contrasts.vlm-raw.aupr",
+      "role": "registered",
+      "quantity": "Selected recipes minus untransformed, aupr",
+      "recorded": {
+        "n": 54,
+        "mean_delta": -0.004739329025275134,
+        "ci95": [
+          -0.005991904276569773,
+          -0.00356534762410694
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 3,
+        "losses": 51
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": -0.00473333333333333,
+        "ci95": [
+          -0.005972222222222218,
+          -0.0035648148148148106
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 3,
+        "losses": 51,
+        "ties": 0
+      },
+      "check": {
+        "abs_diff_mean": 5.99569194180416e-06,
+        "max_abs_diff_ci": 1.9682054347555135e-05,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "VSP-PILOT-01",
+      "key": "contrasts.vlm-raw.cldice",
+      "role": "registered",
+      "quantity": "Selected recipes minus untransformed, cldice",
+      "recorded": {
+        "n": 54,
+        "mean_delta": -0.007525331968930797,
+        "ci95": [
+          -0.009496677450641243,
+          -0.005641484600461326
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 9,
+        "losses": 45
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": -0.007527777777777773,
+        "ci95": [
+          -0.00952606481481481,
+          -0.005679629629629633
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 9,
+        "losses": 45,
+        "ties": 0
+      },
+      "check": {
+        "abs_diff_mean": 2.4458088469757333e-06,
+        "max_abs_diff_ci": 3.814502916830737e-05,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "VSP-PILOT-01",
+      "key": "contrasts.vlm-fixed.dice",
+      "role": "registered",
+      "quantity": "Selected recipes minus fixed CLAHE, dice",
+      "recorded": {
+        "n": 54,
+        "mean_delta": -0.003487073010451402,
+        "ci95": [
+          -0.004469480371893914,
+          -0.0025207218844051074
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 9,
+        "losses": 45
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": -0.003468518518518523,
+        "ci95": [
+          -0.004451944444444454,
+          -0.0025092592592592666
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 9,
+        "losses": 45,
+        "ties": 0
+      },
+      "check": {
+        "abs_diff_mean": 1.8554491932879034e-05,
+        "max_abs_diff_ci": 1.753592744946006e-05,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "VSP-PILOT-01",
+      "key": "contrasts.vlm-fixed.aupr",
+      "role": "registered",
+      "quantity": "Selected recipes minus fixed CLAHE, aupr",
+      "recorded": {
+        "n": 54,
+        "mean_delta": -0.0026897974697247568,
+        "ci95": [
+          -0.003613970521078507,
+          -0.001844636905253838
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 9,
+        "losses": 45
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": -0.002687037037037035,
+        "ci95": [
+          -0.0036037037037036997,
+          -0.0018407407407407437
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 8,
+        "losses": 45,
+        "ties": 1
+      },
+      "check": {
+        "abs_diff_mean": 2.7604326877216784e-06,
+        "max_abs_diff_ci": 1.0266817374807256e-05,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "VSP-PILOT-01",
+      "key": "contrasts.vlm-fixed.cldice",
+      "role": "registered",
+      "quantity": "Selected recipes minus fixed CLAHE, cldice",
+      "recorded": {
+        "n": 54,
+        "mean_delta": -0.004378143761764589,
+        "ci95": [
+          -0.0059973909853013796,
+          -0.0028201850713754075
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 12,
+        "losses": 42
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": -0.004377777777777773,
+        "ci95": [
+          -0.006033379629629624,
+          -0.0028498611111111055
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 12,
+        "losses": 39,
+        "ties": 3
+      },
+      "check": {
+        "abs_diff_mean": 3.659839868160736e-07,
+        "max_abs_diff_ci": 3.5988644328244224e-05,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "VSP-PILOT-01",
+      "key": "contrasts.shuffled-fixed.dice",
+      "role": "registered",
+      "quantity": "Shuffled recipes minus fixed CLAHE, dice",
+      "recorded": {
+        "n": 54,
+        "mean_delta": -0.002819037210637939,
+        "ci95": [
+          -0.00385558746824959,
+          -0.001882128701666747
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 11,
+        "losses": 43
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": -0.002814814814814809,
+        "ci95": [
+          -0.0038703703703703656,
+          -0.00187962962962962
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 11,
+        "losses": 43,
+        "ties": 0
+      },
+      "check": {
+        "abs_diff_mean": 4.2223958231298216e-06,
+        "max_abs_diff_ci": 1.4782902120775727e-05,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "VSP-PILOT-01",
+      "key": "contrasts.shuffled-fixed.aupr",
+      "role": "registered",
+      "quantity": "Shuffled recipes minus fixed CLAHE, aupr",
+      "recorded": {
+        "n": 54,
+        "mean_delta": -0.002382314663594972,
+        "ci95": [
+          -0.0032371923858630805,
+          -0.001606639490573849
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 8,
+        "losses": 46
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": -0.002377777777777779,
+        "ci95": [
+          -0.0032685185185185243,
+          -0.0016037037037037018
+        ],
+        "p_signflip": 9.999000099990002e-05,
+        "wins": 8,
+        "losses": 45,
+        "ties": 1
+      },
+      "check": {
+        "abs_diff_mean": 4.536885817192898e-06,
+        "max_abs_diff_ci": 3.1326132655443845e-05,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "VSP-PILOT-01",
+      "key": "contrasts.shuffled-fixed.cldice",
+      "role": "registered",
+      "quantity": "Shuffled recipes minus fixed CLAHE, cldice",
+      "recorded": {
+        "n": 54,
+        "mean_delta": -0.002455438683594382,
+        "ci95": [
+          -0.00404459324349722,
+          -0.0009078509749862545
+        ],
+        "p_signflip": 0.0030996900309969004,
+        "wins": 18,
+        "losses": 36
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": -0.002451851851851847,
+        "ci95": [
+          -0.0040389351851851845,
+          -0.0008814351851851854
+        ],
+        "p_signflip": 0.0038996100389961006,
+        "wins": 18,
+        "losses": 36,
+        "ties": 0
+      },
+      "check": {
+        "abs_diff_mean": 3.586831742534956e-06,
+        "max_abs_diff_ci": 2.6415789801069066e-05,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "VSP-PILOT-01",
+      "key": "contrasts.vlm_terra-shuffled_terra.dice",
+      "role": "posthoc",
+      "quantity": "Selected minus shuffled recipes, controller terra, dice",
+      "recorded": {
+        "n": 54,
+        "mean_delta": 0.0011946288132674205,
+        "ci95": [
+          -0.0002260984389345912,
+          0.0028831227088615204
+        ],
+        "p_signflip": 0.14328567143285673,
+        "wins": 31,
+        "losses": 23
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": 0.0011962962962962982,
+        "ci95": [
+          -0.00021666666666666362,
+          0.0028833333333333285
+        ],
+        "p_signflip": 0.13988601139886012,
+        "wins": 31,
+        "losses": 23,
+        "ties": 0
+      },
+      "check": {
+        "abs_diff_mean": 1.6674830288776477e-06,
+        "max_abs_diff_ci": 9.43177226792757e-06,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "VSP-PILOT-01",
+      "key": "contrasts.vlm_terra-shuffled_terra.aupr",
+      "role": "posthoc",
+      "quantity": "Selected minus shuffled recipes, controller terra, aupr",
+      "recorded": {
+        "n": 54,
+        "mean_delta": 0.0013947183985833253,
+        "ci95": [
+          0.00015955163288896649,
+          0.002937160984779563
+        ],
+        "p_signflip": 0.035596440355964404,
+        "wins": 35,
+        "losses": 19
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": 0.0013925925925925976,
+        "ci95": [
+          0.00015185185185185752,
+          0.002942638888888887
+        ],
+        "p_signflip": 0.0364963503649635,
+        "wins": 34,
+        "losses": 19,
+        "ties": 1
+      },
+      "check": {
+        "abs_diff_mean": 2.125805990727675e-06,
+        "max_abs_diff_ci": 7.699781037108966e-06,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "VSP-PILOT-01",
+      "key": "contrasts.vlm_terra-shuffled_terra.cldice",
+      "role": "posthoc",
+      "quantity": "Selected minus shuffled recipes, controller terra, cldice",
+      "recorded": {
+        "n": 54,
+        "mean_delta": 0.0021358899434329223,
+        "ci95": [
+          -0.00013944849794486608,
+          0.004999403972056732
+        ],
+        "p_signflip": 0.09509049095090491,
+        "wins": 33,
+        "losses": 21
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": 0.002137037037037026,
+        "ci95": [
+          -9.453703703704915e-05,
+          0.005018518518518502
+        ],
+        "p_signflip": 0.09219078092190781,
+        "wins": 32,
+        "losses": 21,
+        "ties": 1
+      },
+      "check": {
+        "abs_diff_mean": 1.1470936041035884e-06,
+        "max_abs_diff_ci": 4.4911460907816935e-05,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "VSP-PILOT-01",
+      "key": "contrasts.vlm_sol-shuffled_sol.dice",
+      "role": "posthoc",
+      "quantity": "Selected minus shuffled recipes, controller sol, dice",
+      "recorded": {
+        "n": 54,
+        "mean_delta": -0.0004429962879220936,
+        "ci95": [
+          -0.002581707678874197,
+          0.0015229735738670077
+        ],
+        "p_signflip": 0.6747325267473253,
+        "wins": 27,
+        "losses": 27
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": -0.0004388888888888796,
+        "ci95": [
+          -0.002555601851851846,
+          0.0015259722222222222
+        ],
+        "p_signflip": 0.6853314668533147,
+        "wins": 27,
+        "losses": 27,
+        "ties": 0
+      },
+      "check": {
+        "abs_diff_mean": 4.107399033213962e-06,
+        "max_abs_diff_ci": 2.6105827022351e-05,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "VSP-PILOT-01",
+      "key": "contrasts.vlm_sol-shuffled_sol.aupr",
+      "role": "posthoc",
+      "quantity": "Selected minus shuffled recipes, controller sol, aupr",
+      "recorded": {
+        "n": 54,
+        "mean_delta": -0.0009444077852286403,
+        "ci95": [
+          -0.002747988358036806,
+          0.0006639508097259984
+        ],
+        "p_signflip": 0.29357064293570645,
+        "wins": 27,
+        "losses": 27
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": -0.0009259259259259391,
+        "ci95": [
+          -0.002698194444444464,
+          0.0006778703703703599
+        ],
+        "p_signflip": 0.3000699930006999,
+        "wins": 26,
+        "losses": 26,
+        "ties": 2
+      },
+      "check": {
+        "abs_diff_mean": 1.848185930270125e-05,
+        "max_abs_diff_ci": 4.97939135923422e-05,
+        "counts_ok": true,
+        "ok": true
+      }
+    },
+    {
+      "study": "VSP-PILOT-01",
+      "key": "contrasts.vlm_sol-shuffled_sol.cldice",
+      "role": "posthoc",
+      "quantity": "Selected minus shuffled recipes, controller sol, cldice",
+      "recorded": {
+        "n": 54,
+        "mean_delta": 8.028483241082382e-06,
+        "ci95": [
+          -0.0023565947815704065,
+          0.002296467110912513
+        ],
+        "p_signflip": 0.9949005099490051,
+        "wins": 27,
+        "losses": 27
+      },
+      "recomputed": {
+        "n": 54,
+        "mean_delta": 1.1111111111111943e-05,
+        "ci95": [
+          -0.0023111111111111054,
+          0.0023241203703703727
+        ],
+        "p_signflip": 0.9933006699330067,
+        "wins": 27,
+        "losses": 25,
+        "ties": 2
+      },
+      "check": {
+        "abs_diff_mean": 3.082627870029562e-06,
+        "max_abs_diff_ci": 4.548367045930117e-05,
+        "counts_ok": true,
+        "ok": true
+      }
+    }
+  ],
+  "controller_agreement": [
+    {
+      "a": "openai/gpt-5.6-luna",
+      "b": "openai/gpt-5.6-terra",
+      "agree": 26,
+      "n": 54,
+      "kappa": -0.046366782006920404,
+      "kappa_ci95_bootstrap": [
+        -0.2936566481955499,
+        0.21052631578947387
+      ]
+    },
+    {
+      "a": "openai/gpt-5.6-luna",
+      "b": "openai/gpt-5.6-sol",
+      "agree": 19,
+      "n": 54,
+      "kappa": 0.0748898678414097,
+      "kappa_ci95_bootstrap": [
+        -0.06544754571703562,
+        0.21576903737348757
+      ]
+    },
+    {
+      "a": "openai/gpt-5.6-terra",
+      "b": "openai/gpt-5.6-sol",
+      "agree": 24,
+      "n": 54,
+      "kappa": 0.1867469879518072,
+      "kappa_ci95_bootstrap": [
+        0.033373616092312534,
+        0.3434650455927052
+      ]
+    }
+  ],
+  "quoted": {
+    "nna_decision": {
+      "label": "WEAK_INCONCLUSIVE",
+      "min_effect_dice": 0.002,
+      "rule": "STRONG_SUPPORT if pooled crossed-fixed Dice mean >= min_effect_dice, CI excludes 0, and every assignment seed is positive; CONTRADICTION if CI excludes 0 below 0; WEAK_INCONCLUSIVE if mean > 0 otherwise; FALSIFIED_AT_THIS_SCALE if mean <= 0 with CI including 0"
+    },
+    "nna_mean_dice_over_all_regimes": {
+      "common_G0": 0.6649067027790919,
+      "common_G1": 0.8270479906962058,
+      "common_G2": 0.8144991510539012,
+      "crossed_s1": 0.8677393780077384,
+      "crossed_s2": 0.8678142506519313,
+      "crossed_s3": 0.8676329683417191,
+      "fixed_s1": 0.8665114732564093,
+      "fixed_s2": 0.8677428209515433,
+      "fixed_s3": 0.8666846908489592,
+      "raw": 0.8270479906962058
+    },
+    "nna_condition_dice": {
+      "common_G0": 0.8738020181843036,
+      "common_G1": 0.875460749612773,
+      "common_G2": 0.872139568200938,
+      "crossed_s1": 0.8689271334106998,
+      "crossed_s2": 0.8682197698027417,
+      "crossed_s3": 0.867025232482595,
+      "fixed_s1": 0.8683609015129151,
+      "fixed_s2": 0.8679932382693027,
+      "fixed_s3": 0.86574426799858,
+      "raw": 0.875460749612773
+    },
+    "vsp_condition_dice": {
+      "fixed": 0.8738740362668701,
+      "raw": 0.8757241726689252,
+      "shuffled": 0.8710549990562325,
+      "shuffled_sol": 0.8708396415502606,
+      "shuffled_terra": 0.8697061147382464,
+      "vlm": 0.870386963256419,
+      "vlm_sol": 0.8703966452623385,
+      "vlm_terra": 0.8709007435515139
+    },
+    "vsp_recipe_counts": {
+      "R1": 19,
+      "R3": 35
+    }
+  },
+  "failures": []
+}

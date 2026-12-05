@@ -1,0 +1,54 @@
+Supplementary Protocol S1
+Matched Controls and Pre-Committed Effect Thresholds in Small-Sample Segmentation Experiments
+
+Cohort and model
+Use the 54 labelled training images and vessel and field-of-view masks of the RETA Figshare release (https://doi.org/10.6084/m9.figshare.16960855). For each experiment, sort image IDs, permute using NumPy RandomState(20260908), then allocate round-robin to five or six folds as specified in the article. Indices start at zero. Within each fold and arm, initialize PyTorch with 17000 + fold index. Encoder widths were 16, 32, 64, 128 and 256 channels. Each block contained two 3 by 3 convolutions with batch normalization and ReLU. The decoder used transposed convolutions and skip connections. The final checkpoint was scored.
+
+Study 1 recipes
+Start with the unmodified RGB image and an 8-bit colour representation. Restore pixels outside the field of view after each recipe. L denotes the CIELAB lightness channel in OpenCV.
+R0. Copy the input.
+R1. Apply CLAHE to L with clip limit 2 and an 8 by 8 tile grid.
+R2. Enhance local contrast on L using unsharp masking with Gaussian sigma 20 and amount 1.5. Normalize the blur by the blurred field-of-view mask.
+R3. On L normalized to [0,1], estimate the background with the normalized masked Gaussian blur (sigma 60). Multiply lightness by the ratio of mean within-field background to local background (floor 0.001), then clip to [0,1]. Select gamma as log(0.45) divided by log(within-field median), after clipping the median to [0.001,0.999]. Bound gamma to [0.7,1.4] and apply it to the flattened lightness.
+R4. Apply OpenCV fastNlMeansDenoisingColored with luminance and colour strengths of 1, template window 7 and search window 21. Apply R1 to the result.
+R5. Sharpen RGB with Gaussian sigma 1 and amount 0.7, clip to the 8-bit range, then apply R1.
+
+Study 1 allocation
+Obtain one stored recipe ID per photograph. The controller used the prompts below, the original photograph, high reasoning effort and JSON-object output. The archived assignments are needed for exact replay of these stochastic model choices. For the control, collect sorted IDs by recipe. Starting with sorted recipe labels, use NumPy RandomState(20260908) to shuffle the group order and then the IDs within each group. Concatenate the groups, then give each image the recipe 27 positions ahead on this circular list. Sample training images with replacement, and sample crop coordinates and dihedral augmentation codes uniformly. The crop random stream depends on training seed and fold only.
+
+Study 2 allocation
+Apply gamma 0.5, 1 or 2 to each RGB channel with the same 8-bit lookup table for all images in a regime. For each assignment seed (1, 2, 3) initialize NumPy RandomState with that seed, draw a permutation of the three regime labels, and shuffle sorted image IDs within each successive fold. Cycle through the permuted regime labels over the concatenated IDs. For image i with base regime index b, use b in every epoch for the nested arm and (b + epoch) modulo 3 for the crossed arm, starting at epoch zero. Both arms use b at primary evaluation. Each training image appears once per epoch for 276 epochs. Match the single-regime reference to b for each test image. For the all-regime analysis, each test image contributes under each of the three regimes.
+
+Statistical replay
+Use the final, unrounded per-image scores. Retain the same sorted image order for all paired arrays. For each pooled Study 2 contrast, form all assignment-specific differences and take their mean within image first. For each contrast, reset NumPy RandomState to 20260908, draw 10,000 bootstrap rows of 54 image indices with replacement, and calculate the 2.5th and 97.5th percentiles of the row means using linear interpolation. On the same generator stream draw 10,000 rows of independent equiprobable signs. Count absolute sign-flipped means at least as large as the absolute observed mean and report (count + 1)/10001. Wins and losses count strictly positive and strictly negative differences. S1 gives the original aggregate values. S2 uses rounded archived differences and successive omissions of one evaluation fold. Figure ranks sort each series independently. The ranked series cannot reconstruct the fold membership.
+
+Study 1 system message (prompt v1 with the schema as transmitted)
+You are an image-preprocessing controller for a retinal blood-vessel segmentation pipeline.
+
+Your task is NOT to diagnose disease and NOT to segment vessels.
+
+Inspect the supplied RGB colour fundus photograph and choose exactly one preprocessing recipe from the allowed list below. A conventional, deterministic implementation of that recipe will be applied to the whole image before it is given to a convolutional segmentation network that is trained from scratch on such images.
+
+The objective is to improve the visibility of EXISTING retinal vessel boundaries for that network while preserving exact spatial correspondence with a ground-truth mask that you cannot see.
+
+Do not recommend or perform: cropping, resizing, geometric transformations, inpainting, super-resolution, generative editing, or the addition or removal of anatomical structures.
+
+You may choose IDENTITY when processing is unlikely to help. Choosing identity is a legitimate answer, not a failure.
+
+Allowed recipes (parameters are fixed and mild; you choose only the ID):
+R0 = identity
+R1 = CLAHE on the L channel of CIELAB
+R2 = local contrast enhancement (large-radius unsharp mask on L)
+R3 = mild illumination flattening + median-targeted gamma on L
+R4 = mild non-local-means denoising, then CLAHE
+R5 = mild small-radius sharpening, then CLAHE
+
+Assess: illumination uniformity, vessel/background contrast, blur, visible noise, colour or illumination abnormalities, and whether lesions or artefacts interfere with vessel visibility.
+
+Return valid JSON only, matching the requested schema. Keep "reason" under 30 words and "expected_effect" under 20 words.
+
+The JSON MUST match this JSON Schema exactly (no extra keys):
+{"type": "object", "properties": {"recipe_id": {"type": "string", "enum": ["R0", "R1", "R2", "R3", "R4", "R5"]}, "quality": {"type": "object", "properties": {"illumination": {"type": "string", "enum": ["good", "mild_issue", "strong_issue"]}, "contrast": {"type": "string", "enum": ["good", "low", "very_low"]}, "blur": {"type": "string", "enum": ["none", "mild", "strong"]}, "noise": {"type": "string", "enum": ["none", "mild", "strong"]}, "artifact_interference": {"type": "string", "enum": ["none", "mild", "strong"]}}, "required": ["illumination", "contrast", "blur", "noise", "artifact_interference"], "additionalProperties": false}, "confidence": {"type": "number", "minimum": 0.0, "maximum": 1.0}, "reason": {"type": "string"}, "expected_effect": {"type": "string"}}, "required": ["recipe_id", "quality", "confidence", "reason", "expected_effect"], "additionalProperties": false}
+
+User message accompanying the photograph
+Choose one preprocessing recipe for this fundus image and return the JSON.

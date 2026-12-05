@@ -1,0 +1,38 @@
+experiment,contrast,design_timing,analysis_role,n_images,mean_difference,lower_95,upper_95,p_signflip_unadjusted,wins,losses
+NNA-GATE1-01,"Crossed minus nested assignment, dice, pooled over three assignment seeds",registered,primary,54,0.0006912426384128699,4.029626951512126e-05,0.001395335891563284,0.0547945205479452,33,21
+NNA-GATE1-01,"Nested mixture minus the matched single regime, dice, pooled over three assignment seeds",registered,secondary,54,-0.006685977499153699,-0.007979446538147635,-0.005503038999401196,9.999000099990002e-05,2,52
+NNA-GATE1-01,"Crossed mixture minus the matched single regime, dice, pooled over three assignment seeds",registered,secondary,54,-0.0059947348607408265,-0.007066876250980392,-0.004998636816243313,9.999000099990002e-05,2,52
+NNA-GATE1-01,"Crossed minus nested assignment, aupr, pooled over three assignment seeds",registered,secondary,54,0.0008663736244615096,0.00011767789730572822,0.0017424550330389565,0.0365963403659634,35,19
+NNA-GATE1-01,"Nested mixture minus the matched single regime, aupr, pooled over three assignment seeds",registered,secondary,54,-0.006321115690540946,-0.007924825712949208,-0.004994954657229851,9.999000099990002e-05,1,53
+NNA-GATE1-01,"Crossed mixture minus the matched single regime, aupr, pooled over three assignment seeds",registered,secondary,54,-0.005454742066079437,-0.006680694952034232,-0.004413191138253678,9.999000099990002e-05,2,52
+NNA-GATE1-01,"Crossed minus nested assignment, cldice, pooled over three assignment seeds",registered,secondary,54,0.0009886376903737515,6.404520313420524e-05,0.0019430970194450519,0.04659534046595341,33,21
+NNA-GATE1-01,"Nested mixture minus the matched single regime, cldice, pooled over three assignment seeds",registered,secondary,54,-0.008843279199145309,-0.010933840348653814,-0.007043124624017451,9.999000099990002e-05,3,51
+NNA-GATE1-01,"Crossed mixture minus the matched single regime, cldice, pooled over three assignment seeds",registered,secondary,54,-0.007854641508771559,-0.009551375762760465,-0.006348120761327823,9.999000099990002e-05,2,52
+NNA-GATE1-01,"Crossed minus nested, Dice, assignment seed 1",registered,secondary,54,0.0005662318977849014,-0.00020258659616897493,0.001319669909771359,0.1668833116688331,31,23
+NNA-GATE1-01,"Crossed minus nested, Dice, assignment seed 2",registered,secondary,54,0.00022653153343895452,-0.00105878038511304,0.0016949813950219157,0.7737226277372263,27,27
+NNA-GATE1-01,"Crossed minus nested, Dice, assignment seed 3",registered,secondary,54,0.001280964484014754,0.00023406914172043207,0.002466552115191535,0.0216978302169783,35,19
+NNA-GATE1-01,"Mean single-regime model minus the untransformed model, Dice",registered,secondary,54,-0.0016599709467682122,-0.002112365115396817,-0.0012460100681575795,9.999000099990002e-05,5,49
+VSP-PILOT-01,"Selected minus shuffled recipes, dice",registered,"primary, downgraded to descriptive",54,-0.0006680357998134634,-0.0018457907329912002,0.0004795328101044259,0.2655734426557344,23,31
+VSP-PILOT-01,"Selected minus shuffled recipes, aupr",registered,secondary,54,-0.00030748280612978525,-0.0013627779152534342,0.0006696030132120916,0.5655434456554345,28,26
+VSP-PILOT-01,"Selected minus shuffled recipes, cldice",registered,secondary,54,-0.0019227050781702069,-0.003836815699403065,-2.3587040660147574e-05,0.056394360563943605,19,35
+VSP-PILOT-01,"Fixed CLAHE minus untransformed, dice",registered,secondary,54,-0.001850136402055161,-0.0027281513028447227,-0.0009865621840296475,9.999000099990002e-05,12,42
+VSP-PILOT-01,"Fixed CLAHE minus untransformed, aupr",registered,secondary,54,-0.002049531555550377,-0.0028221465582298198,-0.0013122006208633752,9.999000099990002e-05,10,44
+VSP-PILOT-01,"Fixed CLAHE minus untransformed, cldice",registered,secondary,54,-0.003147188207166208,-0.004771728498650512,-0.0015574478195224542,0.00019998000199980003,13,41
+VSP-PILOT-01,"Shuffled recipes minus untransformed, dice",registered,secondary,54,-0.0046691736126931,-0.005920871944460244,-0.0035291991055533996,9.999000099990002e-05,7,47
+VSP-PILOT-01,"Shuffled recipes minus untransformed, aupr",registered,secondary,54,-0.004431846219145348,-0.005531333127115841,-0.003447647807018094,9.999000099990002e-05,2,52
+VSP-PILOT-01,"Shuffled recipes minus untransformed, cldice",registered,secondary,54,-0.005602626890760591,-0.007531544357755312,-0.0037298218219109346,9.999000099990002e-05,10,44
+VSP-PILOT-01,"Selected recipes minus untransformed, dice",registered,secondary,54,-0.005337209412506563,-0.006506505774306352,-0.004217723607941469,9.999000099990002e-05,6,48
+VSP-PILOT-01,"Selected recipes minus untransformed, aupr",registered,secondary,54,-0.004739329025275134,-0.005991904276569773,-0.00356534762410694,9.999000099990002e-05,3,51
+VSP-PILOT-01,"Selected recipes minus untransformed, cldice",registered,secondary,54,-0.007525331968930797,-0.009496677450641243,-0.005641484600461326,9.999000099990002e-05,9,45
+VSP-PILOT-01,"Selected recipes minus fixed CLAHE, dice",registered,secondary,54,-0.003487073010451402,-0.004469480371893914,-0.0025207218844051074,9.999000099990002e-05,9,45
+VSP-PILOT-01,"Selected recipes minus fixed CLAHE, aupr",registered,secondary,54,-0.0026897974697247568,-0.003613970521078507,-0.001844636905253838,9.999000099990002e-05,9,45
+VSP-PILOT-01,"Selected recipes minus fixed CLAHE, cldice",registered,secondary,54,-0.004378143761764589,-0.0059973909853013796,-0.0028201850713754075,9.999000099990002e-05,12,42
+VSP-PILOT-01,"Shuffled recipes minus fixed CLAHE, dice",original four-arm report,additional descriptive comparison,54,-0.002819037210637939,-0.00385558746824959,-0.001882128701666747,9.999000099990002e-05,11,43
+VSP-PILOT-01,"Shuffled recipes minus fixed CLAHE, aupr",original four-arm report,additional descriptive comparison,54,-0.002382314663594972,-0.0032371923858630805,-0.001606639490573849,9.999000099990002e-05,8,46
+VSP-PILOT-01,"Shuffled recipes minus fixed CLAHE, cldice",original four-arm report,additional descriptive comparison,54,-0.002455438683594382,-0.00404459324349722,-0.0009078509749862545,0.0030996900309969004,18,36
+VSP-PILOT-01,"Selected minus shuffled recipes, controller terra, dice",posthoc,exploratory,54,0.0011946288132674205,-0.0002260984389345912,0.0028831227088615204,0.14328567143285673,31,23
+VSP-PILOT-01,"Selected minus shuffled recipes, controller terra, aupr",posthoc,exploratory,54,0.0013947183985833253,0.00015955163288896649,0.002937160984779563,0.035596440355964404,35,19
+VSP-PILOT-01,"Selected minus shuffled recipes, controller terra, cldice",posthoc,exploratory,54,0.0021358899434329223,-0.00013944849794486608,0.004999403972056732,0.09509049095090491,33,21
+VSP-PILOT-01,"Selected minus shuffled recipes, controller sol, dice",posthoc,exploratory,54,-0.0004429962879220936,-0.002581707678874197,0.0015229735738670077,0.6747325267473253,27,27
+VSP-PILOT-01,"Selected minus shuffled recipes, controller sol, aupr",posthoc,exploratory,54,-0.0009444077852286403,-0.002747988358036806,0.0006639508097259984,0.29357064293570645,27,27
+VSP-PILOT-01,"Selected minus shuffled recipes, controller sol, cldice",posthoc,exploratory,54,8.028483241082382e-06,-0.0023565947815704065,0.002296467110912513,0.9949005099490051,27,27

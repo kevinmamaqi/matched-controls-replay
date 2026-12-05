@@ -1,0 +1,35 @@
+{
+  "data_root": "data",
+  "work_root": "work",
+  "n_folds": 6,
+  "fold_seed": 20260908,
+  "gammas": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "assignment_seeds": [
+    1,
+    2,
+    3
+  ],
+  "rotate_every_epochs": 1,
+  "seeds": [
+    17
+  ],
+  "presentations_per_identity": 276,
+  "crop": 512,
+  "batch_size": 4,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "base_channels": 16,
+  "eval_every": 1000,
+  "threshold": 0.5,
+  "device": "auto",
+  "bootstrap_resamples": 10000,
+  "bootstrap_seed": 20260908,
+  "min_effect_dice": 0.002,
+  "calib_min_separability": 0.9,
+  "calib_min_contrast_retention": 0.6,
+  "calib_max_level_loss": 0.25
+}

@@ -1,0 +1,25 @@
+{
+  "data_root": "data",
+  "work_root": "work",
+  "n_folds": 5,
+  "fold_seed": 20260908,
+  "shuffle_seed": 20260908,
+  "seeds": [
+    17
+  ],
+  "crop": 512,
+  "batch_size": 4,
+  "max_steps": 3000,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "base_channels": 16,
+  "eval_every": 1000,
+  "threshold": 0.5,
+  "device": "auto",
+  "prompt_version": "v1",
+  "recipe_version": "v1",
+  "bootstrap_resamples": 10000,
+  "bootstrap_seed": 20260908,
+  "vlm_model": "openai/gpt-5.6-luna",
+  "vlm_effort": "high"
+}
